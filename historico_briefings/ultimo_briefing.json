@@ -1,8 +1,8 @@
 {
   "sucesso": true,
   "data_briefing": "16/12/2026",
-  "hora_geracao": "05:09",
-  "timestamp": "2026-12-16T05:09:25.869167",
+  "hora_geracao": "20:23",
+  "timestamp": "2026-12-16T20:23:47.872245",
   "total_ativos": 253,
   "total_vendas": 162,
   "total_locacao": 91,
@@ -22,45 +22,8 @@
     "oportunidades": 39,
     "muito_acima": 37
   },
-  "novos_imoveis": [
-    {
-      "id": "L5528",
-      "titulo": "Comerciais Prédio em Sertãozinho",
-      "tipo": "Prédio Comercial",
-      "transacao": "Locação",
-      "bairro": "Centro",
-      "preco": 1900.0,
-      "preco_formatado": "1.900"
-    },
-    {
-      "id": "L14621",
-      "titulo": "Casas Padrão em Sertãozinho",
-      "tipo": "Casa",
-      "transacao": "Locação",
-      "bairro": "Centro",
-      "preco": 1760.0,
-      "preco_formatado": "1.760"
-    },
-    {
-      "id": "L37901",
-      "titulo": "Casas Padrão em Sertãozinho",
-      "tipo": "Casa",
-      "transacao": "Locação",
-      "bairro": "Jardim Boa Vista",
-      "preco": 1000.0,
-      "preco_formatado": "1.000"
-    },
-    {
-      "id": "L9056",
-      "titulo": "Comerciais Sala em Sertãozinho",
-      "tipo": "Sala Comercial",
-      "transacao": "Locação",
-      "bairro": "Chácaras Recreio Planalto",
-      "preco": 810.0,
-      "preco_formatado": "810"
-    }
-  ],
-  "total_novos": 4,
+  "novos_imoveis": [],
+  "total_novos": 0,
   "mudancas_preco": [],
   "total_mudancas_preco": 0,
   "top_oportunidades": [
