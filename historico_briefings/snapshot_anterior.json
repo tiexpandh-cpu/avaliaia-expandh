@@ -1,5 +1,5 @@
 {
-  "data_snapshot": "2026-12-20T16:17:09.124060",
+  "data_snapshot": "2026-12-21T20:23:10.944742",
   "total_imoveis": 258,
   "imoveis_mapa": {
     "V92621": {
@@ -11,7 +11,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 44.0,
-      "data_registro": "2026-12-20T16:17:09.123304"
+      "data_registro": "2026-12-21T20:23:10.944322"
     },
     "L00911": {
       "id": "L00911",
@@ -22,7 +22,7 @@
       "bairro": "Jardim Veneto II",
       "cidade": "Sertãozinho",
       "area_util": 101.0,
-      "data_registro": "2026-12-20T16:17:09.123326"
+      "data_registro": "2026-12-21T20:23:10.944327"
     },
     "L26621": {
       "id": "L26621",
@@ -33,7 +33,7 @@
       "bairro": "Jardim Esmeralda",
       "cidade": "Sertãozinho",
       "area_util": 50.0,
-      "data_registro": "2026-12-20T16:17:09.123331"
+      "data_registro": "2026-12-21T20:23:10.944329"
     },
     "L83621": {
       "id": "L83621",
@@ -44,7 +44,7 @@
       "bairro": "Jardim Diamante",
       "cidade": "Sertãozinho",
       "area_util": 34.0,
-      "data_registro": "2026-12-20T16:17:09.123335"
+      "data_registro": "2026-12-21T20:23:10.944331"
     },
     "L54101": {
       "id": "L54101",
@@ -55,7 +55,7 @@
       "bairro": "Jardim Alexandre Balbo",
       "cidade": "Sertãozinho",
       "area_util": 74.0,
-      "data_registro": "2026-12-20T16:17:09.123339"
+      "data_registro": "2026-12-21T20:23:10.944333"
     },
     "L4991": {
       "id": "L4991",
@@ -66,7 +66,7 @@
       "bairro": "Jardim Liberdade",
       "cidade": "Sertãozinho",
       "area_util": 147.0,
-      "data_registro": "2026-12-20T16:17:09.123342"
+      "data_registro": "2026-12-21T20:23:10.944334"
     },
     "L92621": {
       "id": "L92621",
@@ -77,7 +77,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 44.0,
-      "data_registro": "2026-12-20T16:17:09.123347"
+      "data_registro": "2026-12-21T20:23:10.944336"
     },
     "L26321": {
       "id": "L26321",
@@ -88,7 +88,7 @@
       "bairro": "Jardim das Araucárias",
       "cidade": "Sertãozinho",
       "area_util": 80.0,
-      "data_registro": "2026-12-20T16:17:09.123356"
+      "data_registro": "2026-12-21T20:23:10.944339"
     },
     "L18911": {
       "id": "L18911",
@@ -99,7 +99,7 @@
       "bairro": "Jardim Veneto II",
       "cidade": "Sertãozinho",
       "area_util": 50.0,
-      "data_registro": "2026-12-20T16:17:09.123363"
+      "data_registro": "2026-12-21T20:23:10.944341"
     },
     "L7868": {
       "id": "L7868",
@@ -110,7 +110,7 @@
       "bairro": "Jardim Eldorado",
       "cidade": "Sertãozinho",
       "area_util": 52.0,
-      "data_registro": "2026-12-20T16:17:09.123367"
+      "data_registro": "2026-12-21T20:23:10.944343"
     },
     "L4193": {
       "id": "L4193",
@@ -121,7 +121,7 @@
       "bairro": "Jardim Eldorado",
       "cidade": "Sertãozinho",
       "area_util": 44.0,
-      "data_registro": "2026-12-20T16:17:09.123371"
+      "data_registro": "2026-12-21T20:23:10.944344"
     },
     "L42521": {
       "id": "L42521",
@@ -132,7 +132,7 @@
       "bairro": "Jardim Paraíso",
       "cidade": "Sertãozinho",
       "area_util": 70.0,
-      "data_registro": "2026-12-20T16:17:09.123375"
+      "data_registro": "2026-12-21T20:23:10.944346"
     },
     "L9944": {
       "id": "L9944",
@@ -143,7 +143,7 @@
       "bairro": "Conjunto Habitacional Lourenço Domenici",
       "cidade": "Sertãozinho",
       "area_util": 46.0,
-      "data_registro": "2026-12-20T16:17:09.123378"
+      "data_registro": "2026-12-21T20:23:10.944347"
     },
     "L14621": {
       "id": "L14621",
@@ -154,7 +154,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 98.0,
-      "data_registro": "2026-12-20T16:17:09.123390"
+      "data_registro": "2026-12-21T20:23:10.944352"
     },
     "L1799": {
       "id": "L1799",
@@ -165,7 +165,7 @@
       "bairro": "São João",
       "cidade": "Sertãozinho",
       "area_util": 31.0,
-      "data_registro": "2026-12-20T16:17:09.123393"
+      "data_registro": "2026-12-21T20:23:10.944353"
     },
     "L37901": {
       "id": "L37901",
@@ -176,7 +176,7 @@
       "bairro": "Jardim Boa Vista",
       "cidade": "Sertãozinho",
       "area_util": 55.0,
-      "data_registro": "2026-12-20T16:17:09.123395"
+      "data_registro": "2026-12-21T20:23:10.944355"
     },
     "V77621": {
       "id": "V77621",
@@ -187,7 +187,7 @@
       "bairro": "Jardim Cajubá",
       "cidade": "Sertãozinho",
       "area_util": 372.0,
-      "data_registro": "2026-12-20T16:17:09.123399"
+      "data_registro": "2026-12-21T20:23:10.944357"
     },
     "V1178": {
       "id": "V1178",
@@ -198,7 +198,7 @@
       "bairro": "Jardim Boa Vista",
       "cidade": "Sertãozinho",
       "area_util": 143.0,
-      "data_registro": "2026-12-20T16:17:09.123402"
+      "data_registro": "2026-12-21T20:23:10.944358"
     },
     "V17621": {
       "id": "V17621",
@@ -209,7 +209,7 @@
       "bairro": "Jardim Grande Aliança",
       "cidade": "Sertãozinho",
       "area_util": 146.0,
-      "data_registro": "2026-12-20T16:17:09.123404"
+      "data_registro": "2026-12-21T20:23:10.944360"
     },
     "V7439": {
       "id": "V7439",
@@ -220,7 +220,7 @@
       "bairro": "Jardim Boa Sorte",
       "cidade": "Sertãozinho",
       "area_util": 64.0,
-      "data_registro": "2026-12-20T16:17:09.123407"
+      "data_registro": "2026-12-21T20:23:10.944361"
     },
     "V11201": {
       "id": "V11201",
@@ -231,7 +231,7 @@
       "bairro": "Jardim das Araucárias",
       "cidade": "Sertãozinho",
       "area_util": 250.0,
-      "data_registro": "2026-12-20T16:17:09.123410"
+      "data_registro": "2026-12-21T20:23:10.944363"
     },
     "V86621": {
       "id": "V86621",
@@ -242,7 +242,7 @@
       "bairro": "Jardim Alexandre Balbo",
       "cidade": "Sertãozinho",
       "area_util": 225.0,
-      "data_registro": "2026-12-20T16:17:09.123412"
+      "data_registro": "2026-12-21T20:23:10.944364"
     },
     "V78401": {
       "id": "V78401",
@@ -253,7 +253,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 403.0,
-      "data_registro": "2026-12-20T16:17:09.123415"
+      "data_registro": "2026-12-21T20:23:10.944366"
     },
     "V35621": {
       "id": "V35621",
@@ -264,7 +264,7 @@
       "bairro": "Jardim Amália",
       "cidade": "Sertãozinho",
       "area_util": 169.0,
-      "data_registro": "2026-12-20T16:17:09.123418"
+      "data_registro": "2026-12-21T20:23:10.944367"
     },
     "V13421": {
       "id": "V13421",
@@ -275,7 +275,7 @@
       "bairro": "Jardim Terras de Santa Elisa I",
       "cidade": "Sertãozinho",
       "area_util": 200.0,
-      "data_registro": "2026-12-20T16:17:09.123421"
+      "data_registro": "2026-12-21T20:23:10.944369"
     },
     "V02711": {
       "id": "V02711",
@@ -286,7 +286,7 @@
       "bairro": "Jardim Sumaré",
       "cidade": "Sertãozinho",
       "area_util": 224.0,
-      "data_registro": "2026-12-20T16:17:09.123423"
+      "data_registro": "2026-12-21T20:23:10.944370"
     },
     "V3299": {
       "id": "V3299",
@@ -297,7 +297,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 44.0,
-      "data_registro": "2026-12-20T16:17:09.123426"
+      "data_registro": "2026-12-21T20:23:10.944371"
     },
     "V65621": {
       "id": "V65621",
@@ -308,7 +308,7 @@
       "bairro": "Jardim Sumaré",
       "cidade": "Sertãozinho",
       "area_util": 177.0,
-      "data_registro": "2026-12-20T16:17:09.123428"
+      "data_registro": "2026-12-21T20:23:10.944373"
     },
     "V74621": {
       "id": "V74621",
@@ -319,7 +319,7 @@
       "bairro": "Jardim Primeiro de Maio",
       "cidade": "Sertãozinho",
       "area_util": 143.0,
-      "data_registro": "2026-12-20T16:17:09.123431"
+      "data_registro": "2026-12-21T20:23:10.944374"
     },
     "V23621": {
       "id": "V23621",
@@ -330,7 +330,7 @@
       "bairro": "Conjunto Habitacional Lourenço Domenici",
       "cidade": "Sertãozinho",
       "area_util": 271.0,
-      "data_registro": "2026-12-20T16:17:09.123433"
+      "data_registro": "2026-12-21T20:23:10.944376"
     },
     "V35321": {
       "id": "V35321",
@@ -341,7 +341,7 @@
       "bairro": "Jardim Boa Vista",
       "cidade": "Sertãozinho",
       "area_util": 142.0,
-      "data_registro": "2026-12-20T16:17:09.123436"
+      "data_registro": "2026-12-21T20:23:10.944377"
     },
     "L7799": {
       "id": "L7799",
@@ -352,7 +352,7 @@
       "bairro": "São João",
       "cidade": "Sertãozinho",
       "area_util": 254.0,
-      "data_registro": "2026-12-20T16:17:09.123438"
+      "data_registro": "2026-12-21T20:23:10.944378"
     },
     "L05621": {
       "id": "L05621",
@@ -363,7 +363,7 @@
       "bairro": "Jardim Veneto II",
       "cidade": "Sertãozinho",
       "area_util": 47.0,
-      "data_registro": "2026-12-20T16:17:09.123441"
+      "data_registro": "2026-12-21T20:23:10.944380"
     },
     "L88421": {
       "id": "L88421",
@@ -374,7 +374,7 @@
       "bairro": "Parque Residencial Francisco Paschoal",
       "cidade": "Sertãozinho",
       "area_util": 123.0,
-      "data_registro": "2026-12-20T16:17:09.123446"
+      "data_registro": "2026-12-21T20:23:10.944383"
     },
     "L2096": {
       "id": "L2096",
@@ -385,7 +385,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 52.0,
-      "data_registro": "2026-12-20T16:17:09.123448"
+      "data_registro": "2026-12-21T20:23:10.944384"
     },
     "L07901": {
       "id": "L07901",
@@ -396,7 +396,7 @@
       "bairro": "Jardim das Palmeiras",
       "cidade": "Sertãozinho",
       "area_util": 172.0,
-      "data_registro": "2026-12-20T16:17:09.123451"
+      "data_registro": "2026-12-21T20:23:10.944386"
     },
     "L80621": {
       "id": "L80621",
@@ -407,7 +407,7 @@
       "bairro": "Jardim Veneto II",
       "cidade": "Sertãozinho",
       "area_util": 47.0,
-      "data_registro": "2026-12-20T16:17:09.123453"
+      "data_registro": "2026-12-21T20:23:10.944387"
     },
     "L13901": {
       "id": "L13901",
@@ -418,7 +418,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 102.0,
-      "data_registro": "2026-12-20T16:17:09.123455"
+      "data_registro": "2026-12-21T20:23:10.944389"
     },
     "L9056": {
       "id": "L9056",
@@ -429,7 +429,7 @@
       "bairro": "Chácaras Recreio Planalto",
       "cidade": "Sertãozinho",
       "area_util": 24.0,
-      "data_registro": "2026-12-20T16:17:09.123458"
+      "data_registro": "2026-12-21T20:23:10.944390"
     },
     "L2705": {
       "id": "L2705",
@@ -440,7 +440,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 64.0,
-      "data_registro": "2026-12-20T16:17:09.123461"
+      "data_registro": "2026-12-21T20:23:10.944392"
     },
     "L5528": {
       "id": "L5528",
@@ -451,7 +451,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 50.0,
-      "data_registro": "2026-12-20T16:17:09.123463"
+      "data_registro": "2026-12-21T20:23:10.944394"
     },
     "L63521": {
       "id": "L63521",
@@ -462,7 +462,7 @@
       "bairro": "Jardim Alexandre Balbo",
       "cidade": "Sertãozinho",
       "area_util": 46.0,
-      "data_registro": "2026-12-20T16:17:09.123466"
+      "data_registro": "2026-12-21T20:23:10.944395"
     },
     "L25421": {
       "id": "L25421",
@@ -473,7 +473,7 @@
       "bairro": "Shangri-Lá",
       "cidade": "Sertãozinho",
       "area_util": 109.0,
-      "data_registro": "2026-12-20T16:17:09.123468"
+      "data_registro": "2026-12-21T20:23:10.944396"
     },
     "L86321": {
       "id": "L86321",
@@ -484,7 +484,7 @@
       "bairro": "Cidade Jardim",
       "cidade": "Sertãozinho",
       "area_util": 80.0,
-      "data_registro": "2026-12-20T16:17:09.123472"
+      "data_registro": "2026-12-21T20:23:10.944398"
     },
     "L3116": {
       "id": "L3116",
@@ -495,7 +495,7 @@
       "bairro": "Jardim Cajubá",
       "cidade": "Sertãozinho",
       "area_util": 744.0,
-      "data_registro": "2026-12-20T16:17:09.123474"
+      "data_registro": "2026-12-21T20:23:10.944400"
     },
     "L8978": {
       "id": "L8978",
@@ -506,7 +506,7 @@
       "bairro": "São João",
       "cidade": "Sertãozinho",
       "area_util": 772.0,
-      "data_registro": "2026-12-20T16:17:09.123489"
+      "data_registro": "2026-12-21T20:23:10.944402"
     },
     "L3419": {
       "id": "L3419",
@@ -517,7 +517,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 51.0,
-      "data_registro": "2026-12-20T16:17:09.123492"
+      "data_registro": "2026-12-21T20:23:10.944403"
     },
     "L92321": {
       "id": "L92321",
@@ -528,7 +528,7 @@
       "bairro": "CINEP - Cidade Industrial e Empresarial",
       "cidade": "Sertãozinho",
       "area_util": 882.0,
-      "data_registro": "2026-12-20T16:17:09.123495"
+      "data_registro": "2026-12-21T20:23:10.944404"
     },
     "L7631": {
       "id": "L7631",
@@ -539,7 +539,7 @@
       "bairro": "Conjunto Habitacional Doutor Walter Antônio de Pádua Becker",
       "cidade": "Sertãozinho",
       "area_util": 99.0,
-      "data_registro": "2026-12-20T16:17:09.123498"
+      "data_registro": "2026-12-21T20:23:10.944405"
     },
     "L8516": {
       "id": "L8516",
@@ -550,7 +550,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 59.0,
-      "data_registro": "2026-12-20T16:17:09.123503"
+      "data_registro": "2026-12-21T20:23:10.944407"
     },
     "L7325": {
       "id": "L7325",
@@ -561,7 +561,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 33.0,
-      "data_registro": "2026-12-20T16:17:09.123507"
+      "data_registro": "2026-12-21T20:23:10.944408"
     },
     "L00701": {
       "id": "L00701",
@@ -572,7 +572,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 31.0,
-      "data_registro": "2026-12-20T16:17:09.123511"
+      "data_registro": "2026-12-21T20:23:10.944410"
     },
     "L5129": {
       "id": "L5129",
@@ -583,7 +583,7 @@
       "bairro": "Alvorada",
       "cidade": "Sertãozinho",
       "area_util": 160.0,
-      "data_registro": "2026-12-20T16:17:09.123517"
+      "data_registro": "2026-12-21T20:23:10.944413"
     },
     "L71621": {
       "id": "L71621",
@@ -594,7 +594,7 @@
       "bairro": "Alvorada",
       "cidade": "Sertãozinho",
       "area_util": 47.0,
-      "data_registro": "2026-12-20T16:17:09.123520"
+      "data_registro": "2026-12-21T20:23:10.944414"
     },
     "L0248": {
       "id": "L0248",
@@ -605,7 +605,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 548.0,
-      "data_registro": "2026-12-20T16:17:09.123523"
+      "data_registro": "2026-12-21T20:23:10.944416"
     },
     "L34601": {
       "id": "L34601",
@@ -616,7 +616,7 @@
       "bairro": "São João",
       "cidade": "Sertãozinho",
       "area_util": 49.0,
-      "data_registro": "2026-12-20T16:17:09.123526"
+      "data_registro": "2026-12-21T20:23:10.944417"
     },
     "L01811": {
       "id": "L01811",
@@ -627,7 +627,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 25.0,
-      "data_registro": "2026-12-20T16:17:09.123528"
+      "data_registro": "2026-12-21T20:23:10.944418"
     },
     "L16421": {
       "id": "L16421",
@@ -638,7 +638,7 @@
       "bairro": "Jardim Santa Rosa II",
       "cidade": "Sertãozinho",
       "area_util": 59.0,
-      "data_registro": "2026-12-20T16:17:09.123530"
+      "data_registro": "2026-12-21T20:23:10.944420"
     },
     "L59321": {
       "id": "L59321",
@@ -649,7 +649,7 @@
       "bairro": "Cidade Jardim",
       "cidade": "Sertãozinho",
       "area_util": 138.0,
-      "data_registro": "2026-12-20T16:17:09.123533"
+      "data_registro": "2026-12-21T20:23:10.944421"
     },
     "L6059": {
       "id": "L6059",
@@ -660,7 +660,7 @@
       "bairro": "Jardim Veneto II",
       "cidade": "Sertãozinho",
       "area_util": 70.0,
-      "data_registro": "2026-12-20T16:17:09.123535"
+      "data_registro": "2026-12-21T20:23:10.944423"
     },
     "L5156": {
       "id": "L5156",
@@ -671,7 +671,7 @@
       "bairro": "Shangri-Lá",
       "cidade": "Sertãozinho",
       "area_util": 92.0,
-      "data_registro": "2026-12-20T16:17:09.123538"
+      "data_registro": "2026-12-21T20:23:10.944424"
     },
     "L6029": {
       "id": "L6029",
@@ -682,7 +682,7 @@
       "bairro": "Chácaras Recreio Planal",
       "cidade": "Sertãozinho",
       "area_util": 29.0,
-      "data_registro": "2026-12-20T16:17:09.123540"
+      "data_registro": "2026-12-21T20:23:10.944426"
     },
     "L5939": {
       "id": "L5939",
@@ -693,7 +693,7 @@
       "bairro": "Chácaras Recreio Planal",
       "cidade": "Sertãozinho",
       "area_util": 66.0,
-      "data_registro": "2026-12-20T16:17:09.123543"
+      "data_registro": "2026-12-21T20:23:10.944427"
     },
     "L7637": {
       "id": "L7637",
@@ -704,7 +704,7 @@
       "bairro": "Zanini",
       "cidade": "Sertãozinho",
       "area_util": 34.0,
-      "data_registro": "2026-12-20T16:17:09.123545"
+      "data_registro": "2026-12-21T20:23:10.944429"
     },
     "L29021": {
       "id": "L29021",
@@ -715,7 +715,7 @@
       "bairro": "Shangri-Lá",
       "cidade": "Sertãozinho",
       "area_util": 237.0,
-      "data_registro": "2026-12-20T16:17:09.123547"
+      "data_registro": "2026-12-21T20:23:10.944430"
     },
     "L47501": {
       "id": "L47501",
@@ -726,7 +726,7 @@
       "bairro": "Conjunto Habitacional Antônio Pedro Ortolan",
       "cidade": "Sertãozinho",
       "area_util": 200.0,
-      "data_registro": "2026-12-20T16:17:09.123550"
+      "data_registro": "2026-12-21T20:23:10.944431"
     },
     "L58811": {
       "id": "L58811",
@@ -737,7 +737,7 @@
       "bairro": "Distrito Industrial Maria Lúcia Biagi Americano",
       "cidade": "Sertãozinho",
       "area_util": 890.0,
-      "data_registro": "2026-12-20T16:17:09.123553"
+      "data_registro": "2026-12-21T20:23:10.944433"
     },
     "L01421": {
       "id": "L01421",
@@ -748,7 +748,7 @@
       "bairro": "Vila Industrial",
       "cidade": "Sertãozinho",
       "area_util": 480.0,
-      "data_registro": "2026-12-20T16:17:09.123555"
+      "data_registro": "2026-12-21T20:23:10.944434"
     },
     "L31511": {
       "id": "L31511",
@@ -759,7 +759,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 44.0,
-      "data_registro": "2026-12-20T16:17:09.123558"
+      "data_registro": "2026-12-21T20:23:10.944436"
     },
     "L479": {
       "id": "L479",
@@ -770,7 +770,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 274.0,
-      "data_registro": "2026-12-20T16:17:09.123560"
+      "data_registro": "2026-12-21T20:23:10.944437"
     },
     "L64901": {
       "id": "L64901",
@@ -781,7 +781,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 20.0,
-      "data_registro": "2026-12-20T16:17:09.123562"
+      "data_registro": "2026-12-21T20:23:10.944439"
     },
     "L0779": {
       "id": "L0779",
@@ -792,7 +792,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 149.0,
-      "data_registro": "2026-12-20T16:17:09.123565"
+      "data_registro": "2026-12-21T20:23:10.944440"
     },
     "L07421": {
       "id": "L07421",
@@ -803,7 +803,7 @@
       "bairro": "Jardim América",
       "cidade": "Sertãozinho",
       "area_util": 278.0,
-      "data_registro": "2026-12-20T16:17:09.123570"
+      "data_registro": "2026-12-21T20:23:10.944443"
     },
     "L4031": {
       "id": "L4031",
@@ -814,7 +814,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 83.0,
-      "data_registro": "2026-12-20T16:17:09.123572"
+      "data_registro": "2026-12-21T20:23:10.944445"
     },
     "L84521": {
       "id": "L84521",
@@ -825,7 +825,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 211.0,
-      "data_registro": "2026-12-20T16:17:09.123574"
+      "data_registro": "2026-12-21T20:23:10.944446"
     },
     "L72521": {
       "id": "L72521",
@@ -836,7 +836,7 @@
       "bairro": "Jardim Recreio",
       "cidade": "Sertãozinho",
       "area_util": 32.0,
-      "data_registro": "2026-12-20T16:17:09.123578"
+      "data_registro": "2026-12-21T20:23:10.944448"
     },
     "L6068": {
       "id": "L6068",
@@ -847,7 +847,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 48.0,
-      "data_registro": "2026-12-20T16:17:09.123580"
+      "data_registro": "2026-12-21T20:23:10.944449"
     },
     "L5705": {
       "id": "L5705",
@@ -858,7 +858,7 @@
       "bairro": "CENTRO",
       "cidade": "Pontal",
       "area_util": 581.0,
-      "data_registro": "2026-12-20T16:17:09.123583"
+      "data_registro": "2026-12-21T20:23:10.944451"
     },
     "L4388": {
       "id": "L4388",
@@ -869,7 +869,7 @@
       "bairro": "Jardim Veneto II",
       "cidade": "Sertãozinho",
       "area_util": 143.0,
-      "data_registro": "2026-12-20T16:17:09.123585"
+      "data_registro": "2026-12-21T20:23:10.944452"
     },
     "L11021": {
       "id": "L11021",
@@ -880,7 +880,7 @@
       "bairro": "Jardim Recreio",
       "cidade": "Sertãozinho",
       "area_util": 163.0,
-      "data_registro": "2026-12-20T16:17:09.123588"
+      "data_registro": "2026-12-21T20:23:10.944454"
     },
     "L3746": {
       "id": "L3746",
@@ -891,7 +891,7 @@
       "bairro": "Jardim Canaã",
       "cidade": "Sertãozinho",
       "area_util": 130.0,
-      "data_registro": "2026-12-20T16:17:09.123590"
+      "data_registro": "2026-12-21T20:23:10.944455"
     },
     "L3059": {
       "id": "L3059",
@@ -902,7 +902,7 @@
       "bairro": "Jardim Veneto II",
       "cidade": "Sertãozinho",
       "area_util": 70.0,
-      "data_registro": "2026-12-20T16:17:09.123592"
+      "data_registro": "2026-12-21T20:23:10.944457"
     },
     "L22811": {
       "id": "L22811",
@@ -913,7 +913,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 30.0,
-      "data_registro": "2026-12-20T16:17:09.123595"
+      "data_registro": "2026-12-21T20:23:10.944458"
     },
     "L1136": {
       "id": "L1136",
@@ -924,7 +924,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 17.0,
-      "data_registro": "2026-12-20T16:17:09.123597"
+      "data_registro": "2026-12-21T20:23:10.944460"
     },
     "L62321": {
       "id": "L62321",
@@ -935,7 +935,7 @@
       "bairro": "CINEP - Cidade Industrial e Empresarial",
       "cidade": "Sertãozinho",
       "area_util": 975.0,
-      "data_registro": "2026-12-20T16:17:09.123600"
+      "data_registro": "2026-12-21T20:23:10.944461"
     },
     "L2108": {
       "id": "L2108",
@@ -946,7 +946,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 357.0,
-      "data_registro": "2026-12-20T16:17:09.123602"
+      "data_registro": "2026-12-21T20:23:10.944463"
     },
     "L10421": {
       "id": "L10421",
@@ -957,7 +957,7 @@
       "bairro": "Jardim Recreio",
       "cidade": "Sertãozinho",
       "area_util": 45.0,
-      "data_registro": "2026-12-20T16:17:09.123606"
+      "data_registro": "2026-12-21T20:23:10.944465"
     },
     "L29321": {
       "id": "L29321",
@@ -968,7 +968,7 @@
       "bairro": "Jardim Montreal",
       "cidade": "Sertãozinho",
       "area_util": 138.0,
-      "data_registro": "2026-12-20T16:17:09.123609"
+      "data_registro": "2026-12-21T20:23:10.944467"
     },
     "L1781": {
       "id": "L1781",
@@ -979,7 +979,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 34.0,
-      "data_registro": "2026-12-20T16:17:09.123611"
+      "data_registro": "2026-12-21T20:23:10.944468"
     },
     "L4124": {
       "id": "L4124",
@@ -990,7 +990,7 @@
       "bairro": "Jardim Gimenez",
       "cidade": "Sertãozinho",
       "area_util": 198.0,
-      "data_registro": "2026-12-20T16:17:09.123614"
+      "data_registro": "2026-12-21T20:23:10.944469"
     },
     "L60221": {
       "id": "L60221",
@@ -1001,7 +1001,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 263.0,
-      "data_registro": "2026-12-20T16:17:09.123616"
+      "data_registro": "2026-12-21T20:23:10.944471"
     },
     "L30221": {
       "id": "L30221",
@@ -1012,7 +1012,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 139.0,
-      "data_registro": "2026-12-20T16:17:09.123620"
+      "data_registro": "2026-12-21T20:23:10.944474"
     },
     "L96401": {
       "id": "L96401",
@@ -1023,7 +1023,7 @@
       "bairro": "Loteamento Residencial Cidade Jardim",
       "cidade": "Catalão",
       "area_util": 90.0,
-      "data_registro": "2026-12-20T16:17:09.123623"
+      "data_registro": "2026-12-21T20:23:10.944475"
     },
     "L61211": {
       "id": "L61211",
@@ -1034,7 +1034,7 @@
       "bairro": "Chácaras Recreio Planal",
       "cidade": "Sertãozinho",
       "area_util": 23.0,
-      "data_registro": "2026-12-20T16:17:09.123625"
+      "data_registro": "2026-12-21T20:23:10.944477"
     },
     "L31211": {
       "id": "L31211",
@@ -1045,7 +1045,7 @@
       "bairro": "Chácaras Recreio Planal",
       "cidade": "Sertãozinho",
       "area_util": 23.0,
-      "data_registro": "2026-12-20T16:17:09.123627"
+      "data_registro": "2026-12-21T20:23:10.944478"
     },
     "L01211": {
       "id": "L01211",
@@ -1056,7 +1056,7 @@
       "bairro": "Chácaras Recreio Planal",
       "cidade": "Sertãozinho",
       "area_util": 23.0,
-      "data_registro": "2026-12-20T16:17:09.123630"
+      "data_registro": "2026-12-21T20:23:10.944479"
     },
     "L0509": {
       "id": "L0509",
@@ -1067,7 +1067,7 @@
       "bairro": "São João",
       "cidade": "Sertãozinho",
       "area_util": 572.0,
-      "data_registro": "2026-12-20T16:17:09.123633"
+      "data_registro": "2026-12-21T20:23:10.944481"
     },
     "L68801": {
       "id": "L68801",
@@ -1078,7 +1078,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 50.0,
-      "data_registro": "2026-12-20T16:17:09.123635"
+      "data_registro": "2026-12-21T20:23:10.944482"
     },
     "L13811": {
       "id": "L13811",
@@ -1089,7 +1089,7 @@
       "bairro": "Distrito Industrial Waldemar Balbo Júnior (Cruz das Posses)",
       "cidade": "Sertãozinho",
       "area_util": 642.0,
-      "data_registro": "2026-12-20T16:17:09.123637"
+      "data_registro": "2026-12-21T20:23:10.944483"
     },
     "L4409": {
       "id": "L4409",
@@ -1100,7 +1100,7 @@
       "bairro": "Jardim Lopes da Silva",
       "cidade": "Sertãozinho",
       "area_util": 1259.0,
-      "data_registro": "2026-12-20T16:17:09.123640"
+      "data_registro": "2026-12-21T20:23:10.944485"
     },
     "L4583": {
       "id": "L4583",
@@ -1111,7 +1111,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 20.0,
-      "data_registro": "2026-12-20T16:17:09.123642"
+      "data_registro": "2026-12-21T20:23:10.944486"
     },
     "L2903": {
       "id": "L2903",
@@ -1122,7 +1122,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 20.0,
-      "data_registro": "2026-12-20T16:17:09.123645"
+      "data_registro": "2026-12-21T20:23:10.944487"
     },
     "L11111": {
       "id": "L11111",
@@ -1133,7 +1133,7 @@
       "bairro": "Jardim Cajubá",
       "cidade": "Sertãozinho",
       "area_util": 374.0,
-      "data_registro": "2026-12-20T16:17:09.123647"
+      "data_registro": "2026-12-21T20:23:10.944489"
     },
     "L5282": {
       "id": "L5282",
@@ -1144,7 +1144,7 @@
       "bairro": "Distrito Industrial Maria Lúcia Biagi Americano",
       "cidade": "Sertãozinho",
       "area_util": 10000.0,
-      "data_registro": "2026-12-20T16:17:09.123650"
+      "data_registro": "2026-12-21T20:23:10.944490"
     },
     "L3218": {
       "id": "L3218",
@@ -1155,7 +1155,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 179.0,
-      "data_registro": "2026-12-20T16:17:09.123652"
+      "data_registro": "2026-12-21T20:23:10.944492"
     },
     "L9899": {
       "id": "L9899",
@@ -1166,7 +1166,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 524.0,
-      "data_registro": "2026-12-20T16:17:09.123655"
+      "data_registro": "2026-12-21T20:23:10.944493"
     },
     "L2669": {
       "id": "L2669",
@@ -1177,7 +1177,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 90.0,
-      "data_registro": "2026-12-20T16:17:09.123657"
+      "data_registro": "2026-12-21T20:23:10.944495"
     },
     "L0038": {
       "id": "L0038",
@@ -1188,7 +1188,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 227.0,
-      "data_registro": "2026-12-20T16:17:09.123659"
+      "data_registro": "2026-12-21T20:23:10.944496"
     },
     "L8138": {
       "id": "L8138",
@@ -1199,7 +1199,7 @@
       "bairro": "Jardim Boa Vista",
       "cidade": "Sertãozinho",
       "area_util": 913.0,
-      "data_registro": "2026-12-20T16:17:09.123662"
+      "data_registro": "2026-12-21T20:23:10.944498"
     },
     "L2138": {
       "id": "L2138",
@@ -1210,7 +1210,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 207.0,
-      "data_registro": "2026-12-20T16:17:09.123664"
+      "data_registro": "2026-12-21T20:23:10.944499"
     },
     "V44621": {
       "id": "V44621",
@@ -1221,7 +1221,7 @@
       "bairro": "Conjunto Habitacional Doutor Ulysses Silveira Guimarães",
       "cidade": "Sertãozinho",
       "area_util": 140.0,
-      "data_registro": "2026-12-20T16:17:09.123666"
+      "data_registro": "2026-12-21T20:23:10.944501"
     },
     "V16301": {
       "id": "V16301",
@@ -1232,7 +1232,7 @@
       "bairro": "Jardim das Araucárias",
       "cidade": "Sertãozinho",
       "area_util": 295.0,
-      "data_registro": "2026-12-20T16:17:09.123670"
+      "data_registro": "2026-12-21T20:23:10.944504"
     },
     "V5027": {
       "id": "V5027",
@@ -1243,7 +1243,7 @@
       "bairro": "Jardim das Araucárias",
       "cidade": "Sertãozinho",
       "area_util": 250.0,
-      "data_registro": "2026-12-20T16:17:09.123672"
+      "data_registro": "2026-12-21T20:23:10.944505"
     },
     "V8228": {
       "id": "V8228",
@@ -1254,7 +1254,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 211.0,
-      "data_registro": "2026-12-20T16:17:09.123675"
+      "data_registro": "2026-12-21T20:23:10.944506"
     },
     "V1424": {
       "id": "V1424",
@@ -1265,7 +1265,7 @@
       "bairro": "Alvorada",
       "cidade": "Sertãozinho",
       "area_util": 1320.0,
-      "data_registro": "2026-12-20T16:17:09.123677"
+      "data_registro": "2026-12-21T20:23:10.944508"
     },
     "V29021": {
       "id": "V29021",
@@ -1276,7 +1276,7 @@
       "bairro": "Shangri-Lá",
       "cidade": "Sertãozinho",
       "area_util": 237.0,
-      "data_registro": "2026-12-20T16:17:09.123680"
+      "data_registro": "2026-12-21T20:23:10.944509"
     },
     "V6008": {
       "id": "V6008",
@@ -1287,7 +1287,7 @@
       "bairro": "Jardim Vista Alegre",
       "cidade": "Dumont",
       "area_util": 173.0,
-      "data_registro": "2026-12-20T16:17:09.123685"
+      "data_registro": "2026-12-21T20:23:10.944510"
     },
     "V0218": {
       "id": "V0218",
@@ -1298,7 +1298,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 238.0,
-      "data_registro": "2026-12-20T16:17:09.123689"
+      "data_registro": "2026-12-21T20:23:10.944512"
     },
     "V5189": {
       "id": "V5189",
@@ -1309,7 +1309,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 135.0,
-      "data_registro": "2026-12-20T16:17:09.123693"
+      "data_registro": "2026-12-21T20:23:10.944513"
     },
     "V01421": {
       "id": "V01421",
@@ -1320,7 +1320,7 @@
       "bairro": "Vila Industrial",
       "cidade": "Sertãozinho",
       "area_util": 480.0,
-      "data_registro": "2026-12-20T16:17:09.123697"
+      "data_registro": "2026-12-21T20:23:10.944514"
     },
     "V03611": {
       "id": "V03611",
@@ -1331,7 +1331,7 @@
       "bairro": "Jardim Athenas",
       "cidade": "Sertãozinho",
       "area_util": 144.0,
-      "data_registro": "2026-12-20T16:17:09.123700"
+      "data_registro": "2026-12-21T20:23:10.944515"
     },
     "V15401": {
       "id": "V15401",
@@ -1342,7 +1342,7 @@
       "bairro": "Jardim Santa Rosa II",
       "cidade": "Sertãozinho",
       "area_util": 44.0,
-      "data_registro": "2026-12-20T16:17:09.123704"
+      "data_registro": "2026-12-21T20:23:10.944517"
     },
     "V8789": {
       "id": "V8789",
@@ -1353,7 +1353,7 @@
       "bairro": "Alvorada",
       "cidade": "Sertãozinho",
       "area_util": 174.0,
-      "data_registro": "2026-12-20T16:17:09.123708"
+      "data_registro": "2026-12-21T20:23:10.944518"
     },
     "V03101": {
       "id": "V03101",
@@ -1364,7 +1364,7 @@
       "bairro": "Jardim Sumaré",
       "cidade": "Sertãozinho",
       "area_util": 221.0,
-      "data_registro": "2026-12-20T16:17:09.123715"
+      "data_registro": "2026-12-21T20:23:10.944519"
     },
     "V20621": {
       "id": "V20621",
@@ -1375,7 +1375,7 @@
       "bairro": "Vista da Lago",
       "cidade": "Sertãozinho",
       "area_util": 264.0,
-      "data_registro": "2026-12-20T16:17:09.123718"
+      "data_registro": "2026-12-21T20:23:10.944521"
     },
     "V99521": {
       "id": "V99521",
@@ -1386,7 +1386,7 @@
       "bairro": "Jardim Paraíso",
       "cidade": "Sertãozinho",
       "area_util": 200.0,
-      "data_registro": "2026-12-20T16:17:09.123720"
+      "data_registro": "2026-12-21T20:23:10.944522"
     },
     "V09521": {
       "id": "V09521",
@@ -1397,7 +1397,7 @@
       "bairro": "Jardim Recreio dos Bandeirantes",
       "cidade": "Sertãozinho",
       "area_util": 334.0,
-      "data_registro": "2026-12-20T16:17:09.123723"
+      "data_registro": "2026-12-21T20:23:10.944523"
     },
     "V97421": {
       "id": "V97421",
@@ -1408,7 +1408,7 @@
       "bairro": "Jardim Liberdade",
       "cidade": "Sertãozinho",
       "area_util": 184.0,
-      "data_registro": "2026-12-20T16:17:09.123725"
+      "data_registro": "2026-12-21T20:23:10.944525"
     },
     "V45221": {
       "id": "V45221",
@@ -1419,7 +1419,7 @@
       "bairro": "Portal das Flores",
       "cidade": "Sertãozinho",
       "area_util": 117.0,
-      "data_registro": "2026-12-20T16:17:09.123727"
+      "data_registro": "2026-12-21T20:23:10.944526"
     },
     "V09611": {
       "id": "V09611",
@@ -1430,7 +1430,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 348.0,
-      "data_registro": "2026-12-20T16:17:09.123730"
+      "data_registro": "2026-12-21T20:23:10.944527"
     },
     "V2828": {
       "id": "V2828",
@@ -1441,7 +1441,7 @@
       "bairro": "Jardim Grande Aliança",
       "cidade": "Sertãozinho",
       "area_util": 162.0,
-      "data_registro": "2026-12-20T16:17:09.123733"
+      "data_registro": "2026-12-21T20:23:10.944546"
     },
     "V17321": {
       "id": "V17321",
@@ -1452,7 +1452,7 @@
       "bairro": "Jardim Eldorado",
       "cidade": "Sertãozinho",
       "area_util": 45.0,
-      "data_registro": "2026-12-20T16:17:09.123736"
+      "data_registro": "2026-12-21T20:23:10.944548"
     },
     "V79211": {
       "id": "V79211",
@@ -1463,7 +1463,7 @@
       "bairro": "Jardim Montreal",
       "cidade": "Sertãozinho",
       "area_util": 331.0,
-      "data_registro": "2026-12-20T16:17:09.123738"
+      "data_registro": "2026-12-21T20:23:10.944551"
     },
     "V5399": {
       "id": "V5399",
@@ -1474,7 +1474,7 @@
       "bairro": "Alvorada",
       "cidade": "Sertãozinho",
       "area_util": 88.0,
-      "data_registro": "2026-12-20T16:17:09.123740"
+      "data_registro": "2026-12-21T20:23:10.944554"
     },
     "V5324": {
       "id": "V5324",
@@ -1485,7 +1485,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 93.0,
-      "data_registro": "2026-12-20T16:17:09.123743"
+      "data_registro": "2026-12-21T20:23:10.944556"
     },
     "V78521": {
       "id": "V78521",
@@ -1496,7 +1496,7 @@
       "bairro": "Vista da Lago",
       "cidade": "Sertãozinho",
       "area_util": 240.0,
-      "data_registro": "2026-12-20T16:17:09.123745"
+      "data_registro": "2026-12-21T20:23:10.944558"
     },
     "V48521": {
       "id": "V48521",
@@ -1507,7 +1507,7 @@
       "bairro": "Vista da Lago",
       "cidade": "Sertãozinho",
       "area_util": 240.0,
-      "data_registro": "2026-12-20T16:17:09.123747"
+      "data_registro": "2026-12-21T20:23:10.944560"
     },
     "V28811": {
       "id": "V28811",
@@ -1518,7 +1518,7 @@
       "bairro": "Vista da Lago",
       "cidade": "Sertãozinho",
       "area_util": 254.0,
-      "data_registro": "2026-12-20T16:17:09.123750"
+      "data_registro": "2026-12-21T20:23:10.944562"
     },
     "V87521": {
       "id": "V87521",
@@ -1529,7 +1529,7 @@
       "bairro": "Jardim Diamante",
       "cidade": "Sertãozinho",
       "area_util": 151.0,
-      "data_registro": "2026-12-20T16:17:09.123752"
+      "data_registro": "2026-12-21T20:23:10.944564"
     },
     "V06521": {
       "id": "V06521",
@@ -1540,7 +1540,7 @@
       "bairro": "Jardim Eldorado",
       "cidade": "Sertãozinho",
       "area_util": 52.0,
-      "data_registro": "2026-12-20T16:17:09.123754"
+      "data_registro": "2026-12-21T20:23:10.944566"
     },
     "V99311": {
       "id": "V99311",
@@ -1551,7 +1551,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 483.0,
-      "data_registro": "2026-12-20T16:17:09.123757"
+      "data_registro": "2026-12-21T20:23:10.944568"
     },
     "V20321": {
       "id": "V20321",
@@ -1562,7 +1562,7 @@
       "bairro": "Jardim Nassim Mamed",
       "cidade": "Sertãozinho",
       "area_util": 140.0,
-      "data_registro": "2026-12-20T16:17:09.123759"
+      "data_registro": "2026-12-21T20:23:10.944570"
     },
     "V79421": {
       "id": "V79421",
@@ -1573,7 +1573,7 @@
       "bairro": "Jardim das Araucárias",
       "cidade": "Sertãozinho",
       "area_util": 500.0,
-      "data_registro": "2026-12-20T16:17:09.123762"
+      "data_registro": "2026-12-21T20:23:10.944573"
     },
     "V66521": {
       "id": "V66521",
@@ -1584,7 +1584,7 @@
       "bairro": "Jardim do Engenho",
       "cidade": "Sertãozinho",
       "area_util": 200.0,
-      "data_registro": "2026-12-20T16:17:09.123765"
+      "data_registro": "2026-12-21T20:23:10.944575"
     },
     "V2969": {
       "id": "V2969",
@@ -1595,7 +1595,7 @@
       "bairro": "Jardim Santa Rosa",
       "cidade": "Sertãozinho",
       "area_util": 200.0,
-      "data_registro": "2026-12-20T16:17:09.123771"
+      "data_registro": "2026-12-21T20:23:10.944577"
     },
     "V44321": {
       "id": "V44321",
@@ -1606,7 +1606,7 @@
       "bairro": "Cidade Jardim",
       "cidade": "Sertãozinho",
       "area_util": 151.0,
-      "data_registro": "2026-12-20T16:17:09.123774"
+      "data_registro": "2026-12-21T20:23:10.944580"
     },
     "V65321": {
       "id": "V65321",
@@ -1617,7 +1617,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 99.0,
-      "data_registro": "2026-12-20T16:17:09.123778"
+      "data_registro": "2026-12-21T20:23:10.944582"
     },
     "V6611": {
       "id": "V6611",
@@ -1628,7 +1628,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 125.0,
-      "data_registro": "2026-12-20T16:17:09.123789"
+      "data_registro": "2026-12-21T20:23:10.944584"
     },
     "V6329": {
       "id": "V6329",
@@ -1639,7 +1639,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 125.0,
-      "data_registro": "2026-12-20T16:17:09.123793"
+      "data_registro": "2026-12-21T20:23:10.944585"
     },
     "V6332": {
       "id": "V6332",
@@ -1650,7 +1650,7 @@
       "bairro": "Conjunto Habitacional Lourenço Domenici",
       "cidade": "Sertãozinho",
       "area_util": 102.0,
-      "data_registro": "2026-12-20T16:17:09.123795"
+      "data_registro": "2026-12-21T20:23:10.944587"
     },
     "V8918": {
       "id": "V8918",
@@ -1661,7 +1661,7 @@
       "bairro": "Jardim Eldorado",
       "cidade": "Sertãozinho",
       "area_util": 68.0,
-      "data_registro": "2026-12-20T16:17:09.123800"
+      "data_registro": "2026-12-21T20:23:10.944590"
     },
     "V15521": {
       "id": "V15521",
@@ -1672,7 +1672,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 48.0,
-      "data_registro": "2026-12-20T16:17:09.123802"
+      "data_registro": "2026-12-21T20:23:10.944592"
     },
     "V12521": {
       "id": "V12521",
@@ -1683,7 +1683,7 @@
       "bairro": "Jardim Nova Sertãozinho",
       "cidade": "Sertãozinho",
       "area_util": 300.0,
-      "data_registro": "2026-12-20T16:17:09.123805"
+      "data_registro": "2026-12-21T20:23:10.944593"
     },
     "V4145": {
       "id": "V4145",
@@ -1694,7 +1694,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 372.0,
-      "data_registro": "2026-12-20T16:17:09.123807"
+      "data_registro": "2026-12-21T20:23:10.944594"
     },
     "V8729": {
       "id": "V8729",
@@ -1705,7 +1705,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 581.0,
-      "data_registro": "2026-12-20T16:17:09.123809"
+      "data_registro": "2026-12-21T20:23:10.944596"
     },
     "V9449": {
       "id": "V9449",
@@ -1716,7 +1716,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 2087.0,
-      "data_registro": "2026-12-20T16:17:09.123812"
+      "data_registro": "2026-12-21T20:23:10.944597"
     },
     "V94211": {
       "id": "V94211",
@@ -1727,7 +1727,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 402.0,
-      "data_registro": "2026-12-20T16:17:09.123814"
+      "data_registro": "2026-12-21T20:23:10.944598"
     },
     "V35021": {
       "id": "V35021",
@@ -1738,7 +1738,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 83.0,
-      "data_registro": "2026-12-20T16:17:09.123817"
+      "data_registro": "2026-12-21T20:23:10.944600"
     },
     "V35111": {
       "id": "V35111",
@@ -1749,7 +1749,7 @@
       "bairro": "Conjunto Habitacional Antônio Nadaletto Mazzer",
       "cidade": "Sertãozinho",
       "area_util": 117.0,
-      "data_registro": "2026-12-20T16:17:09.123819"
+      "data_registro": "2026-12-21T20:23:10.944601"
     },
     "V4118": {
       "id": "V4118",
@@ -1760,7 +1760,7 @@
       "bairro": "Jardim Diamante",
       "cidade": "Sertãozinho",
       "area_util": 169.0,
-      "data_registro": "2026-12-20T16:17:09.123821"
+      "data_registro": "2026-12-21T20:23:10.944602"
     },
     "V2357": {
       "id": "V2357",
@@ -1771,7 +1771,7 @@
       "bairro": "Jardim Florenzza",
       "cidade": "Sertãozinho",
       "area_util": 280.0,
-      "data_registro": "2026-12-20T16:17:09.123824"
+      "data_registro": "2026-12-21T20:23:10.944603"
     },
     "V4157": {
       "id": "V4157",
@@ -1782,7 +1782,7 @@
       "bairro": "Jardim Florenzza",
       "cidade": "Sertãozinho",
       "area_util": 292.0,
-      "data_registro": "2026-12-20T16:17:09.123826"
+      "data_registro": "2026-12-21T20:23:10.944605"
     },
     "V9257": {
       "id": "V9257",
@@ -1793,7 +1793,7 @@
       "bairro": "Jardim Florenzza",
       "cidade": "Sertãozinho",
       "area_util": 276.0,
-      "data_registro": "2026-12-20T16:17:09.123829"
+      "data_registro": "2026-12-21T20:23:10.944606"
     },
     "V6257": {
       "id": "V6257",
@@ -1804,7 +1804,7 @@
       "bairro": "Jardim Florenzza",
       "cidade": "Sertãozinho",
       "area_util": 276.0,
-      "data_registro": "2026-12-20T16:17:09.123830"
+      "data_registro": "2026-12-21T20:23:10.944607"
     },
     "V3257": {
       "id": "V3257",
@@ -1815,7 +1815,7 @@
       "bairro": "Jardim Florenzza",
       "cidade": "Sertãozinho",
       "area_util": 276.0,
-      "data_registro": "2026-12-20T16:17:09.123833"
+      "data_registro": "2026-12-21T20:23:10.944609"
     },
     "V0257": {
       "id": "V0257",
@@ -1826,7 +1826,7 @@
       "bairro": "Jardim Florenzza",
       "cidade": "Sertãozinho",
       "area_util": 276.0,
-      "data_registro": "2026-12-20T16:17:09.123835"
+      "data_registro": "2026-12-21T20:23:10.944610"
     },
     "V7157": {
       "id": "V7157",
@@ -1837,7 +1837,7 @@
       "bairro": "Jardim Florenzza",
       "cidade": "Sertãozinho",
       "area_util": 276.0,
-      "data_registro": "2026-12-20T16:17:09.123837"
+      "data_registro": "2026-12-21T20:23:10.944611"
     },
     "V33611": {
       "id": "V33611",
@@ -1848,7 +1848,7 @@
       "bairro": "Jardim Nova Europa",
       "cidade": "Sertãozinho",
       "area_util": 194.0,
-      "data_registro": "2026-12-20T16:17:09.123839"
+      "data_registro": "2026-12-21T20:23:10.944613"
     },
     "V88811": {
       "id": "V88811",
@@ -1859,7 +1859,7 @@
       "bairro": "Jardim Recreio",
       "cidade": "Sertãozinho",
       "area_util": 172.0,
-      "data_registro": "2026-12-20T16:17:09.123842"
+      "data_registro": "2026-12-21T20:23:10.944614"
     },
     "V50021": {
       "id": "V50021",
@@ -1870,7 +1870,7 @@
       "bairro": "São João",
       "cidade": "Sertãozinho",
       "area_util": 212.0,
-      "data_registro": "2026-12-20T16:17:09.123845"
+      "data_registro": "2026-12-21T20:23:10.944617"
     },
     "V8078": {
       "id": "V8078",
@@ -1881,7 +1881,7 @@
       "bairro": "Jardim Boa Vista",
       "cidade": "Sertãozinho",
       "area_util": 113.0,
-      "data_registro": "2026-12-20T16:17:09.123848"
+      "data_registro": "2026-12-21T20:23:10.944619"
     },
     "V53021": {
       "id": "V53021",
@@ -1892,7 +1892,7 @@
       "bairro": "Jardim Jamaica",
       "cidade": "Sertãozinho",
       "area_util": 190.0,
-      "data_registro": "2026-12-20T16:17:09.123852"
+      "data_registro": "2026-12-21T20:23:10.944621"
     },
     "V23321": {
       "id": "V23321",
@@ -1903,7 +1903,7 @@
       "bairro": "Parque das Aroeiras",
       "cidade": "Sertãozinho",
       "area_util": 281.0,
-      "data_registro": "2026-12-20T16:17:09.123855"
+      "data_registro": "2026-12-21T20:23:10.944623"
     },
     "V16001": {
       "id": "V16001",
@@ -1914,7 +1914,7 @@
       "bairro": "São João",
       "cidade": "Sertãozinho",
       "area_util": 162.0,
-      "data_registro": "2026-12-20T16:17:09.123857"
+      "data_registro": "2026-12-21T20:23:10.944624"
     },
     "V7859": {
       "id": "V7859",
@@ -1925,7 +1925,7 @@
       "bairro": "Jardim Helena",
       "cidade": "Sertãozinho",
       "area_util": 113.0,
-      "data_registro": "2026-12-20T16:17:09.123859"
+      "data_registro": "2026-12-21T20:23:10.944625"
     },
     "V48221": {
       "id": "V48221",
@@ -1936,7 +1936,7 @@
       "bairro": "Jardim das Araucárias",
       "cidade": "Sertãozinho",
       "area_util": 295.0,
-      "data_registro": "2026-12-20T16:17:09.123862"
+      "data_registro": "2026-12-21T20:23:10.944627"
     },
     "V81221": {
       "id": "V81221",
@@ -1947,7 +1947,7 @@
       "bairro": "Jardim Sul",
       "cidade": "Sertãozinho",
       "area_util": 242.0,
-      "data_registro": "2026-12-20T16:17:09.123864"
+      "data_registro": "2026-12-21T20:23:10.944628"
     },
     "V72221": {
       "id": "V72221",
@@ -1958,7 +1958,7 @@
       "bairro": "Cidade Jardim",
       "cidade": "Sertãozinho",
       "area_util": 74.0,
-      "data_registro": "2026-12-20T16:17:09.123866"
+      "data_registro": "2026-12-21T20:23:10.944629"
     },
     "V4124": {
       "id": "V4124",
@@ -1969,7 +1969,7 @@
       "bairro": "Jardim Gimenez",
       "cidade": "Sertãozinho",
       "area_util": 198.0,
-      "data_registro": "2026-12-20T16:17:09.123869"
+      "data_registro": "2026-12-21T20:23:10.944631"
     },
     "V82301": {
       "id": "V82301",
@@ -1980,7 +1980,7 @@
       "bairro": "Conjunto Habitacional Maurílio Biagi",
       "cidade": "Sertãozinho",
       "area_util": 99.0,
-      "data_registro": "2026-12-20T16:17:09.123871"
+      "data_registro": "2026-12-21T20:23:10.944632"
     },
     "V2348": {
       "id": "V2348",
@@ -1991,7 +1991,7 @@
       "bairro": "Jardim Athenas",
       "cidade": "Sertãozinho",
       "area_util": 308.0,
-      "data_registro": "2026-12-20T16:17:09.123873"
+      "data_registro": "2026-12-21T20:23:10.944633"
     },
     "V51221": {
       "id": "V51221",
@@ -2002,7 +2002,7 @@
       "bairro": "Jardim Terras de Santa Elisa I",
       "cidade": "Sertãozinho",
       "area_util": 240.0,
-      "data_registro": "2026-12-20T16:17:09.123876"
+      "data_registro": "2026-12-21T20:23:10.944635"
     },
     "V37121": {
       "id": "V37121",
@@ -2013,7 +2013,7 @@
       "bairro": "Jardim Recreio dos Bandeirantes",
       "cidade": "Sertãozinho",
       "area_util": 286.0,
-      "data_registro": "2026-12-20T16:17:09.123878"
+      "data_registro": "2026-12-21T20:23:10.944636"
     },
     "V25811": {
       "id": "V25811",
@@ -2024,7 +2024,7 @@
       "bairro": "Cruz das Posses",
       "cidade": "Sertãozinho",
       "area_util": 200.0,
-      "data_registro": "2026-12-20T16:17:09.123881"
+      "data_registro": "2026-12-21T20:23:10.944637"
     },
     "V37511": {
       "id": "V37511",
@@ -2035,7 +2035,7 @@
       "bairro": "Jardim Recreio",
       "cidade": "Sertãozinho",
       "area_util": 118.0,
-      "data_registro": "2026-12-20T16:17:09.123883"
+      "data_registro": "2026-12-21T20:23:10.944638"
     },
     "V67001": {
       "id": "V67001",
@@ -2046,7 +2046,7 @@
       "bairro": "Jardim Grande Aliança",
       "cidade": "Sertãozinho",
       "area_util": 200.0,
-      "data_registro": "2026-12-20T16:17:09.123886"
+      "data_registro": "2026-12-21T20:23:10.944640"
     },
     "V0356": {
       "id": "V0356",
@@ -2057,7 +2057,7 @@
       "bairro": "Jardim Itapuã",
       "cidade": "Sertãozinho",
       "area_util": 388.0,
-      "data_registro": "2026-12-20T16:17:09.123888"
+      "data_registro": "2026-12-21T20:23:10.944641"
     },
     "V89801": {
       "id": "V89801",
@@ -2068,7 +2068,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 200.0,
-      "data_registro": "2026-12-20T16:17:09.123890"
+      "data_registro": "2026-12-21T20:23:10.944642"
     },
     "V89021": {
       "id": "V89021",
@@ -2079,7 +2079,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 304.0,
-      "data_registro": "2026-12-20T16:17:09.123892"
+      "data_registro": "2026-12-21T20:23:10.944643"
     },
     "V9143": {
       "id": "V9143",
@@ -2090,7 +2090,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 122.0,
-      "data_registro": "2026-12-20T16:17:09.123896"
+      "data_registro": "2026-12-21T20:23:10.944646"
     },
     "V61121": {
       "id": "V61121",
@@ -2101,7 +2101,7 @@
       "bairro": "Jardim Morada das Estrelas",
       "cidade": "Sertãozinho",
       "area_util": 188.0,
-      "data_registro": "2026-12-20T16:17:09.123898"
+      "data_registro": "2026-12-21T20:23:10.944648"
     },
     "V0659": {
       "id": "V0659",
@@ -2112,7 +2112,7 @@
       "bairro": "Jardim Nova Sertãozinho",
       "cidade": "Sertãozinho",
       "area_util": 625.0,
-      "data_registro": "2026-12-20T16:17:09.123900"
+      "data_registro": "2026-12-21T20:23:10.944649"
     },
     "V24401": {
       "id": "V24401",
@@ -2123,7 +2123,7 @@
       "bairro": "Jardim Recreio dos Bandeirantes",
       "cidade": "Sertãozinho",
       "area_util": 161.0,
-      "data_registro": "2026-12-20T16:17:09.123903"
+      "data_registro": "2026-12-21T20:23:10.944651"
     },
     "V62411": {
       "id": "V62411",
@@ -2134,7 +2134,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 209.0,
-      "data_registro": "2026-12-20T16:17:09.123905"
+      "data_registro": "2026-12-21T20:23:10.944652"
     },
     "V65021": {
       "id": "V65021",
@@ -2145,7 +2145,7 @@
       "bairro": "CENTRO",
       "cidade": "Pontal",
       "area_util": 209.0,
-      "data_registro": "2026-12-20T16:17:09.123907"
+      "data_registro": "2026-12-21T20:23:10.944653"
     },
     "V5693": {
       "id": "V5693",
@@ -2156,7 +2156,7 @@
       "bairro": "Jardim Soljumar",
       "cidade": "Sertãozinho",
       "area_util": 325.0,
-      "data_registro": "2026-12-20T16:17:09.123909"
+      "data_registro": "2026-12-21T20:23:10.944654"
     },
     "V00311": {
       "id": "V00311",
@@ -2167,7 +2167,7 @@
       "bairro": "Jardim Alexandre Balbo",
       "cidade": "Sertãozinho",
       "area_util": 206.0,
-      "data_registro": "2026-12-20T16:17:09.123911"
+      "data_registro": "2026-12-21T20:23:10.944656"
     },
     "V3077": {
       "id": "V3077",
@@ -2178,7 +2178,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 241.0,
-      "data_registro": "2026-12-20T16:17:09.123914"
+      "data_registro": "2026-12-21T20:23:10.944657"
     },
     "V58601": {
       "id": "V58601",
@@ -2189,7 +2189,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 218.0,
-      "data_registro": "2026-12-20T16:17:09.123916"
+      "data_registro": "2026-12-21T20:23:10.944658"
     },
     "V5936": {
       "id": "V5936",
@@ -2200,7 +2200,7 @@
       "bairro": "Jardim das Palmeiras",
       "cidade": "Sertãozinho",
       "area_util": 2588.0,
-      "data_registro": "2026-12-20T16:17:09.123918"
+      "data_registro": "2026-12-21T20:23:10.944660"
     },
     "V47111": {
       "id": "V47111",
@@ -2211,7 +2211,7 @@
       "bairro": "Jardim Paraíso",
       "cidade": "Sertãozinho",
       "area_util": 170.0,
-      "data_registro": "2026-12-20T16:17:09.123921"
+      "data_registro": "2026-12-21T20:23:10.944661"
     },
     "V9317": {
       "id": "V9317",
@@ -2222,7 +2222,7 @@
       "bairro": "Conjunto Habitacional Antônio Costa Patrão",
       "cidade": "Sertãozinho",
       "area_util": 148.0,
-      "data_registro": "2026-12-20T16:17:09.123923"
+      "data_registro": "2026-12-21T20:23:10.944662"
     },
     "V96911": {
       "id": "V96911",
@@ -2233,7 +2233,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 187.0,
-      "data_registro": "2026-12-20T16:17:09.123925"
+      "data_registro": "2026-12-21T20:23:10.944664"
     },
     "V54911": {
       "id": "V54911",
@@ -2244,7 +2244,7 @@
       "bairro": "Jardim Recreio dos Bandeirantes",
       "cidade": "Sertãozinho",
       "area_util": 290.0,
-      "data_registro": "2026-12-20T16:17:09.123927"
+      "data_registro": "2026-12-21T20:23:10.944665"
     },
     "V62501": {
       "id": "V62501",
@@ -2255,7 +2255,7 @@
       "bairro": "Jardim Santa Isabel",
       "cidade": "Sertãozinho",
       "area_util": 65.0,
-      "data_registro": "2026-12-20T16:17:09.123929"
+      "data_registro": "2026-12-21T20:23:10.944667"
     },
     "V47711": {
       "id": "V47711",
@@ -2266,7 +2266,7 @@
       "bairro": "São João",
       "cidade": "Sertãozinho",
       "area_util": 184.0,
-      "data_registro": "2026-12-20T16:17:09.123931"
+      "data_registro": "2026-12-21T20:23:10.944668"
     },
     "V75611": {
       "id": "V75611",
@@ -2277,7 +2277,7 @@
       "bairro": "Jardim Gimenez",
       "cidade": "Sertãozinho",
       "area_util": 146.0,
-      "data_registro": "2026-12-20T16:17:09.123934"
+      "data_registro": "2026-12-21T20:23:10.944669"
     },
     "V62711": {
       "id": "V62711",
@@ -2288,7 +2288,7 @@
       "bairro": "Jardim Tropical",
       "cidade": "Sertãozinho",
       "area_util": 418.0,
-      "data_registro": "2026-12-20T16:17:09.123936"
+      "data_registro": "2026-12-21T20:23:10.944670"
     },
     "V1655": {
       "id": "V1655",
@@ -2299,7 +2299,7 @@
       "bairro": "Conjunto Habitacional Antônio Costa Patrão",
       "cidade": "Sertãozinho",
       "area_util": 128.0,
-      "data_registro": "2026-12-20T16:17:09.123941"
+      "data_registro": "2026-12-21T20:23:10.944673"
     },
     "V57611": {
       "id": "V57611",
@@ -2310,7 +2310,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 1093.0,
-      "data_registro": "2026-12-20T16:17:09.123943"
+      "data_registro": "2026-12-21T20:23:10.944675"
     },
     "V41801": {
       "id": "V41801",
@@ -2321,7 +2321,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 170.0,
-      "data_registro": "2026-12-20T16:17:09.123946"
+      "data_registro": "2026-12-21T20:23:10.944676"
     },
     "V4829": {
       "id": "V4829",
@@ -2332,7 +2332,7 @@
       "bairro": "Jardim Liberdade",
       "cidade": "Sertãozinho",
       "area_util": 187.0,
-      "data_registro": "2026-12-20T16:17:09.123948"
+      "data_registro": "2026-12-21T20:23:10.944678"
     },
     "V2279": {
       "id": "V2279",
@@ -2343,7 +2343,7 @@
       "bairro": "Jardim das Palmeiras",
       "cidade": "Sertãozinho",
       "area_util": 170.0,
-      "data_registro": "2026-12-20T16:17:09.123950"
+      "data_registro": "2026-12-21T20:23:10.944679"
     },
     "V5369": {
       "id": "V5369",
@@ -2354,7 +2354,7 @@
       "bairro": "Jardim das Palmeiras",
       "cidade": "Sertãozinho",
       "area_util": 1319.0,
-      "data_registro": "2026-12-20T16:17:09.123954"
+      "data_registro": "2026-12-21T20:23:10.944680"
     },
     "V5279": {
       "id": "V5279",
@@ -2365,7 +2365,7 @@
       "bairro": "Jardim das Palmeiras",
       "cidade": "Sertãozinho",
       "area_util": 1289.0,
-      "data_registro": "2026-12-20T16:17:09.123956"
+      "data_registro": "2026-12-21T20:23:10.944682"
     },
     "V51011": {
       "id": "V51011",
@@ -2376,7 +2376,7 @@
       "bairro": "Jardim das Palmeiras",
       "cidade": "Sertãozinho",
       "area_util": 161.0,
-      "data_registro": "2026-12-20T16:17:09.123959"
+      "data_registro": "2026-12-21T20:23:10.944683"
     },
     "V20411": {
       "id": "V20411",
@@ -2387,7 +2387,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 300.0,
-      "data_registro": "2026-12-20T16:17:09.123961"
+      "data_registro": "2026-12-21T20:23:10.944684"
     },
     "V69311": {
       "id": "V69311",
@@ -2398,7 +2398,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 370.0,
-      "data_registro": "2026-12-20T16:17:09.123963"
+      "data_registro": "2026-12-21T20:23:10.944686"
     },
     "V39311": {
       "id": "V39311",
@@ -2409,7 +2409,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 344.0,
-      "data_registro": "2026-12-20T16:17:09.123966"
+      "data_registro": "2026-12-21T20:23:10.944687"
     },
     "V09311": {
       "id": "V09311",
@@ -2420,7 +2420,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 315.0,
-      "data_registro": "2026-12-20T16:17:09.123968"
+      "data_registro": "2026-12-21T20:23:10.944688"
     },
     "V78311": {
       "id": "V78311",
@@ -2431,7 +2431,7 @@
       "bairro": "Jardim Campo Alegre",
       "cidade": "Sertãozinho",
       "area_util": 284.0,
-      "data_registro": "2026-12-20T16:17:09.123970"
+      "data_registro": "2026-12-21T20:23:10.944689"
     },
     "V81401": {
       "id": "V81401",
@@ -2442,7 +2442,7 @@
       "bairro": "Shangri-Lá",
       "cidade": "Sertãozinho",
       "area_util": 110.0,
-      "data_registro": "2026-12-20T16:17:09.123972"
+      "data_registro": "2026-12-21T20:23:10.944691"
     },
     "V3239": {
       "id": "V3239",
@@ -2453,7 +2453,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 415.0,
-      "data_registro": "2026-12-20T16:17:09.123974"
+      "data_registro": "2026-12-21T20:23:10.944692"
     },
     "V7829": {
       "id": "V7829",
@@ -2464,7 +2464,7 @@
       "bairro": "Jardim 5 de Dezembro",
       "cidade": "Sertãozinho",
       "area_util": 499.0,
-      "data_registro": "2026-12-20T16:17:09.123976"
+      "data_registro": "2026-12-21T20:23:10.944693"
     },
     "V5549": {
       "id": "V5549",
@@ -2475,7 +2475,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 901.0,
-      "data_registro": "2026-12-20T16:17:09.123979"
+      "data_registro": "2026-12-21T20:23:10.944695"
     },
     "V22211": {
       "id": "V22211",
@@ -2486,7 +2486,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 264.0,
-      "data_registro": "2026-12-20T16:17:09.123981"
+      "data_registro": "2026-12-21T20:23:10.944696"
     },
     "V6989": {
       "id": "V6989",
@@ -2497,7 +2497,7 @@
       "bairro": "Cruz das Posses",
       "cidade": "Cruz das posses",
       "area_util": 405.0,
-      "data_registro": "2026-12-20T16:17:09.123984"
+      "data_registro": "2026-12-21T20:23:10.944697"
     },
     "V77111": {
       "id": "V77111",
@@ -2508,7 +2508,7 @@
       "bairro": "Jardim Alexandre Balbo",
       "cidade": "Sertãozinho",
       "area_util": 191.0,
-      "data_registro": "2026-12-20T16:17:09.123986"
+      "data_registro": "2026-12-21T20:23:10.944699"
     },
     "V39011": {
       "id": "V39011",
@@ -2519,7 +2519,7 @@
       "bairro": "Centro",
       "cidade": "Dumont",
       "area_util": 194.0,
-      "data_registro": "2026-12-20T16:17:09.123990"
+      "data_registro": "2026-12-21T20:23:10.944702"
     },
     "V4658": {
       "id": "V4658",
@@ -2530,7 +2530,7 @@
       "bairro": "Vila Industrial",
       "cidade": "Sertãozinho",
       "area_util": 111.0,
-      "data_registro": "2026-12-20T16:17:09.123993"
+      "data_registro": "2026-12-21T20:23:10.944703"
     },
     "V74111": {
       "id": "V74111",
@@ -2541,7 +2541,7 @@
       "bairro": "Jardim Recreio dos Bandeirantes",
       "cidade": "Sertãozinho",
       "area_util": 170.0,
-      "data_registro": "2026-12-20T16:17:09.123995"
+      "data_registro": "2026-12-21T20:23:10.944704"
     },
     "V9008": {
       "id": "V9008",
@@ -2552,7 +2552,7 @@
       "bairro": "Jardim Recreio dos Bandeirantes",
       "cidade": "Sertãozinho",
       "area_util": 424.0,
-      "data_registro": "2026-12-20T16:17:09.123998"
+      "data_registro": "2026-12-21T20:23:10.944706"
     },
     "V6878": {
       "id": "V6878",
@@ -2563,7 +2563,7 @@
       "bairro": "Jardim do Engenho",
       "cidade": "Sertãozinho",
       "area_util": 155.0,
-      "data_registro": "2026-12-20T16:17:09.124000"
+      "data_registro": "2026-12-21T20:23:10.944707"
     },
     "V57101": {
       "id": "V57101",
@@ -2574,7 +2574,7 @@
       "bairro": "Conjunto Habitacional Maurílio Biagi",
       "cidade": "Sertãozinho",
       "area_util": 185.0,
-      "data_registro": "2026-12-20T16:17:09.124002"
+      "data_registro": "2026-12-21T20:23:10.944708"
     },
     "V9809": {
       "id": "V9809",
@@ -2585,7 +2585,7 @@
       "bairro": "Jardim Santo Antônio",
       "cidade": "Sertãozinho",
       "area_util": 149.0,
-      "data_registro": "2026-12-20T16:17:09.124005"
+      "data_registro": "2026-12-21T20:23:10.944710"
     },
     "V48011": {
       "id": "V48011",
@@ -2596,7 +2596,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 153.0,
-      "data_registro": "2026-12-20T16:17:09.124007"
+      "data_registro": "2026-12-21T20:23:10.944711"
     },
     "V2654": {
       "id": "V2654",
@@ -2607,7 +2607,7 @@
       "bairro": "Jardim São José",
       "cidade": "Sertãozinho",
       "area_util": 351.0,
-      "data_registro": "2026-12-20T16:17:09.124009"
+      "data_registro": "2026-12-21T20:23:10.944712"
     },
     "V19601": {
       "id": "V19601",
@@ -2618,7 +2618,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 218.0,
-      "data_registro": "2026-12-20T16:17:09.124011"
+      "data_registro": "2026-12-21T20:23:10.944713"
     },
     "V74201": {
       "id": "V74201",
@@ -2629,7 +2629,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 229.0,
-      "data_registro": "2026-12-20T16:17:09.124014"
+      "data_registro": "2026-12-21T20:23:10.944715"
     },
     "V94901": {
       "id": "V94901",
@@ -2640,7 +2640,7 @@
       "bairro": "Jardim Sumaré",
       "cidade": "Sertãozinho",
       "area_util": 359.0,
-      "data_registro": "2026-12-20T16:17:09.124016"
+      "data_registro": "2026-12-21T20:23:10.944716"
     },
     "V2549": {
       "id": "V2549",
@@ -2651,7 +2651,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 134.0,
-      "data_registro": "2026-12-20T16:17:09.124019"
+      "data_registro": "2026-12-21T20:23:10.944717"
     },
     "V81701": {
       "id": "V81701",
@@ -2662,7 +2662,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 473.0,
-      "data_registro": "2026-12-20T16:17:09.124021"
+      "data_registro": "2026-12-21T20:23:10.944718"
     },
     "V15701": {
       "id": "V15701",
@@ -2673,7 +2673,7 @@
       "bairro": "Jardim Alexandre Balbo",
       "cidade": "Sertãozinho",
       "area_util": 225.0,
-      "data_registro": "2026-12-20T16:17:09.124023"
+      "data_registro": "2026-12-21T20:23:10.944719"
     },
     "V6779": {
       "id": "V6779",
@@ -2684,7 +2684,7 @@
       "bairro": "Parque das Aroeiras",
       "cidade": "Sertãozinho",
       "area_util": 1040.0,
-      "data_registro": "2026-12-20T16:17:09.124025"
+      "data_registro": "2026-12-21T20:23:10.944721"
     },
     "V4649": {
       "id": "V4649",
@@ -2695,7 +2695,7 @@
       "bairro": "Jardim do Engenho",
       "cidade": "Sertãozinho",
       "area_util": 366.0,
-      "data_registro": "2026-12-20T16:17:09.124027"
+      "data_registro": "2026-12-21T20:23:10.944722"
     },
     "V1649": {
       "id": "V1649",
@@ -2706,7 +2706,7 @@
       "bairro": "Jardim do Engenho",
       "cidade": "Sertãozinho",
       "area_util": 396.0,
-      "data_registro": "2026-12-20T16:17:09.124030"
+      "data_registro": "2026-12-21T20:23:10.944723"
     },
     "V5747": {
       "id": "V5747",
@@ -2717,7 +2717,7 @@
       "bairro": "Jardim Venezza",
       "cidade": "Sertãozinho",
       "area_util": 358.0,
-      "data_registro": "2026-12-20T16:17:09.124032"
+      "data_registro": "2026-12-21T20:23:10.944725"
     },
     "V2747": {
       "id": "V2747",
@@ -2728,7 +2728,7 @@
       "bairro": "Jardim Venezza",
       "cidade": "Sertãozinho",
       "area_util": 335.0,
-      "data_registro": "2026-12-20T16:17:09.124036"
+      "data_registro": "2026-12-21T20:23:10.944728"
     },
     "V9647": {
       "id": "V9647",
@@ -2739,7 +2739,7 @@
       "bairro": "Jardim Venezza",
       "cidade": "Sertãozinho",
       "area_util": 311.0,
-      "data_registro": "2026-12-20T16:17:09.124039"
+      "data_registro": "2026-12-21T20:23:10.944729"
     },
     "V6647": {
       "id": "V6647",
@@ -2750,7 +2750,7 @@
       "bairro": "Jardim Venezza",
       "cidade": "Sertãozinho",
       "area_util": 287.0,
-      "data_registro": "2026-12-20T16:17:09.124041"
+      "data_registro": "2026-12-21T20:23:10.944731"
     },
     "V92201": {
       "id": "V92201",
@@ -2761,7 +2761,7 @@
       "bairro": "Jardim Nobil Jose Lorenzato",
       "cidade": "Dumont",
       "area_util": 300.0,
-      "data_registro": "2026-12-20T16:17:09.124043"
+      "data_registro": "2026-12-21T20:23:10.944732"
     },
     "V62201": {
       "id": "V62201",
@@ -2772,7 +2772,7 @@
       "bairro": "Jardim Nobil Jose Lorenzato",
       "cidade": "Dumont",
       "area_util": 722.0,
-      "data_registro": "2026-12-20T16:17:09.124045"
+      "data_registro": "2026-12-21T20:23:10.944733"
     },
     "V3599": {
       "id": "V3599",
@@ -2783,7 +2783,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 213.0,
-      "data_registro": "2026-12-20T16:17:09.124048"
+      "data_registro": "2026-12-21T20:23:10.944735"
     },
     "V7898": {
       "id": "V7898",
@@ -2794,7 +2794,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 435.0,
-      "data_registro": "2026-12-20T16:17:09.124050"
+      "data_registro": "2026-12-21T20:23:10.944736"
     },
     "V0479": {
       "id": "V0479",
@@ -2805,7 +2805,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 4908.0,
-      "data_registro": "2026-12-20T16:17:09.124052"
+      "data_registro": "2026-12-21T20:23:10.944737"
     },
     "V3209": {
       "id": "V3209",
@@ -2816,7 +2816,7 @@
       "bairro": "Jardim Recreio dos Bandeirantes",
       "cidade": "Sertãozinho",
       "area_util": 209.0,
-      "data_registro": "2026-12-20T16:17:09.124054"
+      "data_registro": "2026-12-21T20:23:10.944739"
     },
     "V1787": {
       "id": "V1787",
@@ -2827,7 +2827,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 280.0,
-      "data_registro": "2026-12-20T16:17:09.124057"
+      "data_registro": "2026-12-21T20:23:10.944740"
     },
     "V0629": {
       "id": "V0629",
@@ -2838,7 +2838,7 @@
       "bairro": "Centro",
       "cidade": "Sertãozinho",
       "area_util": 435.0,
-      "data_registro": "2026-12-20T16:17:09.124059"
+      "data_registro": "2026-12-21T20:23:10.944741"
     }
   }
 }
